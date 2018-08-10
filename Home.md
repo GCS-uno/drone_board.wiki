@@ -16,7 +16,7 @@ Use original guides to set up your Navio autopilot board with Raspberry Pi compu
 ## Connecting to GCS.uno
 
 After you set up your drone and can connect with it using regular ground control software 
-(such as [QGroundControl](1) or [MissionPlanner](2)), there are few steps left to control a drone remotely 
+(such as [QGroundControl](http://qgroundcontrol.com/) or [MissionPlanner](http://ardupilot.org/planner/docs/common-install-mission-planner.html)), there are few steps left to control a drone remotely 
 over 4G networks.
 
 
@@ -54,16 +54,24 @@ Check status:
     sudo systemctl status arducopter
     
 It should be active and running.
+![arducopter running](https://github.com/GCS-uno/drone_board/wiki/static/images/arducopter_running.png "Arducopter running")
+
+
 
 
 ### Check MAVProxy
 
-[MAVProxy](3) is used to be able to simultaneously connect to autopilot both desktop GCS (over on-board or local WiFi) 
+[MAVProxy](http://ardupilot.github.io/MAVProxy/html/getting_started/download_and_installation.html) is used to be able to simultaneously connect to autopilot both desktop GCS (over on-board or local WiFi) 
 and our web-based GCS. It is already installed in Emlid Raspbian image, just check it by running this command:
 
     mavproxy.py --master=udp:127.0.0.1:14550 --out=tcpin:0.0.0.0:5762
     
-After executing this command you'll see your autopilot messages. Ctrl+C to exit.
+After executing this command you'll see your autopilot messages. 
+![mavproxy running](https://github.com/GCS-uno/drone_board/wiki/static/images/mavproxy_running.png "MAVProxy running")
+
+Ctrl+C to exit.
+
+
 
 
 ### Video streaming
@@ -101,15 +109,21 @@ Test it with Raspicam camera connected to PI:
 Ctrl+C after 10 seconds and check if a video file `test.h264` exists and readable.
 
 
+
+
 ### Install Node JS
 
     curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
     sudo apt-get install -y nodejs build-essential
 
 
+
+
 ### Install PM2 process manager
 
     sudo npm install pm2 -g
+
+
 
 
 ### Install board scripts
@@ -126,6 +140,8 @@ If you are sure not to use them, just skip to the next step, otherwise make them
     chmod +x video.sh
 
 
+
+
 ### Get your drone keys
 
 Sign in to your GCS.uno dashboard (https://pilot.gcs.uno), add new drone and get its MAVLink and Video keys.
@@ -138,6 +154,8 @@ The same for Video key (replace `abcd1234`):
 
     VIDEO_KEY=abcd1234; echo "export VIDEO_KEY=$VIDEO_KEY" >>~/.bash_profile && source ~/.bash_profile
     
+
+
 
 ### Test MAVLink connection
 
@@ -156,6 +174,8 @@ Now run `drone.js' to check connection with GCS.uno server:
 If it reports that connection is established, Ctrl+C to stop and run it again with PM2:
 
     pm2 start drone.js --name drone
+
+
 
 
 ### Enable scripts to start on system boot
@@ -178,13 +198,6 @@ You'll see `mavproxy` and `drone` scripts running.
 Now check your GCS.uno dashboard, you can see you drone's telemetry streaming.
 
 
-![arducopter running](https://github.com/GCS-uno/drone_board/wiki/static/images/arducopter_running.png "Arducopter running")
 
 
-
-
-
-1: http://qgroundcontrol.com/
-2: http://ardupilot.org/planner/docs/common-install-mission-planner.html
-3: http://ardupilot.github.io/MAVProxy/html/getting_started/download_and_installation.html
 
