@@ -1,3 +1,1 @@
-GCS.uno
-Test1
-Test2
+[GCS.uno Pilot dashboard](https://pilot.gcs.uno)
