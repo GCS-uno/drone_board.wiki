@@ -144,15 +144,19 @@ If you are sure not to use them, just skip to the next step, otherwise make them
 
 ### Get your drone keys
 
-Sign in to your GCS.uno dashboard (https://pilot.gcs.uno), add new drone and get its MAVLink and Video keys.
+Sign in to [GCS.uno Pilot dashboard](https://pilot.gcs.uno), add new drone and get its MAVLink and Video keys.
+
+![get_drone_keys](https://github.com/GCS-uno/drone_board/wiki/static/images/get_drone_keys.png "Get drone keys")
+
+
 Then put them in following commands to be readable by scripts.
 For MAVLink key (replace `abcd1234` with one copied from dashboard):
 
-    MAVLINK_KEY=abcd1234; echo "export MAVLINK_KEY=$MAVLINK_KEY" >>~/.bash_profile && source ~/.bash_profile
+    DRONE_MAVLINK_KEY=abcd1234; echo "export DRONE_MAVLINK_KEY=$DRONE_MAVLINK_KEY" >>~/.bash_profile && source ~/.bash_profile
 
 The same for Video key (replace `abcd1234`):
 
-    VIDEO_KEY=abcd1234; echo "export VIDEO_KEY=$VIDEO_KEY" >>~/.bash_profile && source ~/.bash_profile
+    DRONE_VIDEO_KEY=abcd1234; echo "export DRONE_VIDEO_KEY=$DRONE_VIDEO_KEY" >>~/.bash_profile && source ~/.bash_profile
     
 
 
