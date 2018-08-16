@@ -1,7 +1,9 @@
 # Installation
 
 This guide is for setting up Navio 2 autopilot with Raspberry Pi to be controlled remotely over 4G networks using
-web-based ground control station GCS.uno
+web-based ground control station GCS.uno.
+
+![navio_2_rpi](https://github.com/GCS-uno/drone_board/wiki/static/images/Navio2_RPI.jpg "Navio 2 and Raspberry Pi")
 
 
 ## Autopilot installation
@@ -161,23 +163,27 @@ The same for Video key (replace `abcd1234`):
 
 
 
-### Test MAVLink connection
+### Start board scripts
 
-Check MAVProxy again:
+Check MAVProxy script:
     
     ./mavproxy.sh
 
-If it looks good Ctrl+C to exit and run it in background with PM2 process manager:
+If it looks good `Ctrl+C` to exit and run it in background with PM2 process manager:
 
     pm2 start mavproxy.sh --name mavproxy
 
-Now run `drone.js' to check connection with GCS.uno server:
+Now run `drone.js` to check connection with GCS.uno server:
 
     node drone    
     
-If it reports that connection is established, Ctrl+C to stop and run it again with PM2:
+If it reports that connection is established, `Ctrl+C` to stop and run it again with PM2:
 
     pm2 start drone.js --name drone
+
+And finally start script for video streaming:
+
+    pm2 start video.sh --name video
 
 
 
