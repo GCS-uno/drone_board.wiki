@@ -32,7 +32,9 @@ Each time you click `GCS link` in the menu, a new bridge is created and the prev
 ## Connecting QGroundControl
 
 OS: Windows, MacOS, Linux, iOS, Android
+
 QGroundControl website: http://qgroundcontrol.com
+
 
 If you configured video streaming to GCS.uno media server, then copy the RTSP URL above 
 and put it to General settings in QGroundControl
@@ -44,15 +46,15 @@ Then move to `Comm Links` and click `ADD` button:
 
 
 Choose connection type as TCP, name it, copy & paste host address and TCP port number and click `OK`:
-![qgcs_mavlink_2](https://github.com/GCS-uno/drone_board/wiki/static/images/qgcs_mavlink_2.png "Connecting QGroundControl to GCS.uno")
+![gcs_mavlink_2](https://github.com/GCS-uno/drone_board/wiki/static/images/gcs_mavlink_2.png "Connecting QGroundControl to GCS.uno")
 
 
 Click on the comm link button just created and then click Connect:
-![qgcs_mavlink_3](https://github.com/GCS-uno/drone_board/wiki/static/images/qgcs_mavlink_3.png "Connecting QGroundControl to GCS.uno")
+![gcs_mavlink_3](https://github.com/GCS-uno/drone_board/wiki/static/images/gcs_mavlink_3.png "Connecting QGroundControl to GCS.uno")
 
 
 After connecting use QGroundControl as usual:
-![qgcs_mavlink_4](https://github.com/GCS-uno/drone_board/wiki/static/images/qgcs_mavlink_4.png "Connecting QGroundControl to GCS.uno")
+![gcs_mavlink_4](https://github.com/GCS-uno/drone_board/wiki/static/images/gcs_mavlink_4.png "Connecting QGroundControl to GCS.uno")
 
 
 
