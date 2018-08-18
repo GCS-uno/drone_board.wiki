@@ -1,6 +1,6 @@
 # Connect with your GCS app
 
-You can connect to your drone with your favourite desktop or mobile Control Station software using GCS.uno server.
+You can connect to your drone with your favorite desktop or mobile Control Station software using GCS.uno MAVLink proxy server.
 
 
 ## Get links
