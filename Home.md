@@ -1,3 +1,6 @@
+gcs-uno-scheme-1.png
+
+
 # Installation
 
 This guide is for setting up Navio 2 autopilot with Raspberry Pi to be controlled remotely over 4G networks using
@@ -208,6 +211,13 @@ You'll see `mavproxy` and `drone` scripts running.
 Now check your GCS.uno dashboard, you can see you drone's telemetry streaming.
 
 
+## Connect USB 4G modem
+
+![4g_usb_modem](https://github.com/GCS-uno/drone_board/wiki/static/images/4g_usb_modem.jpg "4G LTE USB modem")
+
+Almost all 4G modems work fine with Raspberry Pi computers without any additional configuration. 
+Just check if you have SIM-card with enabled 4G internet option. 
+Otherwise look into modem's manual to find out how to use it with Linux-based systems.
 
 
 
